@@ -1,0 +1,32 @@
+Musician(id , name , st , city ,phone )
+Musician_song(Musician_id , song_title)
+Album(( id , date , title ,Musician_id)
+Musician_Instrument(Instrument_id , Musician_id)
+Instrument(name , key )
+Song(Title , Author , Album_id)
+
+
+-----------------------------------------------------------
+
+
+Sales_office(NUM , loc )
+Property( Property_id , Property_add , city , state , zip , NUM )
+Property_Owner(owner_id , Property_id , Percent-owned)
+Owner( Owner_id , Owner_name )
+Employee(Employee_id , Employee_name ,NUM)
+
+
+
+
+-----------------------------------------------------------
+
+
+
+Patient{ name , id , DOB ,ward_id)
+Consultant_Patient(Consultant_id , Patient_id)
+Consultant( id , name )
+ward ( ward_id , ward_name )
+Nurse (id , name ,ward_id)
+nurse_Patient_ drug (Nurse_id ,Patient_id , Drug_id, date ,time, dosage) 
+Drug( id , name )
+
